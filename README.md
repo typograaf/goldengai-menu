@@ -97,14 +97,22 @@ The artwork is tagged Coated FOGRA39 in the illustrator's PSD; the sRGB renders 
 converted from that profile. (`magick "menu GG_CMYKflat_FINAL.psd[0]" fogra39.icc`
 extracts it.)
 
-## Before this goes online
+## Publishing
+
+Live at https://typograaf.github.io/goldengai-menu/ (repo `typograaf/goldengai-menu`, public).
+
+    ./deploy.sh        # or: npm run deploy
+
+`main` holds the source without `fonts/`; `deploy.sh` pushes the complete site,
+fonts included, to the `gh-pages` branch. Commit, push and deploy after every change.
+
+## Still open
 
 - **Fonts.** The Knockout file came with a readme from a free-font download site
-  and the Flicker file is a DEMO cut. Serving them from a public site needs proper
-  licences (Knockout web/app licence from Hoefler&Co / Monotype, the full Flicker,
-  and a licence check for Bergen Mono).
-- **Repository.** A public GitHub Pages repo would publish the fonts and the
-  client's artwork. Use a private repo with Pages, or another host.
+  and the Flicker file is a DEMO cut. They are now served from a public site and
+  sit in the public `gh-pages` branch: proper licences are needed (Knockout web/app
+  licence, the full Flicker, and a licence check for Bergen Mono).
+- **Artwork.** The client's illustration is in the public repo.
 - **Printer.** The PDF keeps the structure of the original PDF/X-1a file, but it
   has not been through an Acrobat preflight. Send one test file to the printer
   before relying on it.
