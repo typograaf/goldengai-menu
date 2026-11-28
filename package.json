@@ -1,0 +1,1 @@
+{"type":"module","name":"goldengai-menu","private":true,"version":"1.0.0","scripts":{"start":"python3 -m http.server 8137","test":"node test/fuzz.mjs 4000 && node test/export.mjs","deploy":"./deploy.sh"}}
