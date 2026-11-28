@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Golden Gai menu</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="boot" class="boot">
+    <p id="boot-msg">Menu laden…</p>
+    <button id="boot-retry" class="btn" hidden>Opnieuw proberen</button>
+  </div>
+
+  <div id="app" hidden>
+    <div class="switch" role="tablist" aria-label="Weergave">
+      <button id="show-edit" class="on">Bewerken</button>
+      <button id="show-preview">Voorbeeld</button>
+    </div>
+
+    <main class="body" id="body">
+      <section class="editor" id="editor" aria-label="Menu bewerken">
+        <nav class="tabs" id="tabs" role="tablist"></nav>
+        <div class="issues" id="issues" aria-live="polite"></div>
+        <div class="form" id="form"></div>
+        <div class="actions-row" id="actions">
+          <button data-act="save-file">Bewaar als bestand</button>
+          <button data-act="open-file">Open bestand</button>
+          <button data-act="export-pdf">Exporteer PDF</button>
+          <button data-act="export-jpg">Exporteer JPEG</button>
+        </div>
+      </section>
+
+      <section class="preview" aria-label="Voorbeeld">
+        <div class="stage" id="stage"><canvas id="canvas"></canvas></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="overlay" id="overlay" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" id="dialog"></div>
+  </div>
+  <div class="toast" id="toast" hidden></div>
+  <input type="file" id="file-input" accept=".json,.pdf,application/json,application/pdf" hidden>
+
+  <script src="vendor/fontkit.umd.min.js"></script>
+  <script src="vendor/pdf-lib.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+  <noscript>Deze pagina heeft JavaScript nodig.</noscript>
+</body>
+</html>
